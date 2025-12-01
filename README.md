@@ -63,11 +63,13 @@ Antes de iniciar o desenvolvimento, o candidato deve analisar:
 
 | Critério | Peso |
 |----------|------|
-| Qualidade do Código | 25% |
-| Design & UX | 25% |
+
+| Inovação | 25% |
+| Qualidade do Código | 20% |
+| Design & UX | 20% |
 | Funcionalidade | 20% |
 | Performance | 15% |
-| Inovação | 15% |
+
 
 ---
 
